@@ -13,7 +13,7 @@
       <PackageReference Include="Saritasa.Tools.Domain" Version="0.8.2" />
       <PackageReference Include="System.ComponentModel.Annotations" Version="5.0.0" />
       <PackageReference Include="System.Linq.Async" Version="5.0.0" />
-      <PackageReference Include="YamlDotNet" Version="9.1.4" />
+      <PackageReference Include="YamlDotNet" Version="18.1.2" />
     </ItemGroup>
 
 </Project>
